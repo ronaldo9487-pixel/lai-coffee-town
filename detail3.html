@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.css">
+    <link rel="stylesheet" type="text/css" href="css/detail.css">
+    <title>賴家咖啡町</title>
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="index.html">賴家咖啡町</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+            <ul class="navbar-nav mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">網站首頁</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="about.html">民宿介紹</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="travel.html">在地體驗</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="room.html">線上訂房</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="contact.html">聯絡資訊</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+  </header>
+
+
+   
+  <div class="container">
+  <div class="detail-box">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-6">
+        <img src="images/room5.png" class="detail-img" alt="山眠家庭房">
+      </div>
+
+<div class="col-lg-6">
+        <h2 class="detail-title">山眠家庭房</h2>
+        <p class="detail-text">
+          適合家人一起放慢步調的溫暖空間。<br>
+          房內提供寬敞床位與舒適動線，讓一家人能在山霧、
+          咖啡香與暖燈之間，好好共享一段安靜假期。
+        </p>
+
+        <p class="price">NT$5,600 / 晚</p>
+
+        <form class="row g-3 align-items-center">
+          <div class="col-md-5">
+            <select class="form-select">
+              <option selected>請選擇間數</option>
+              <option>一間</option>
+              <option>二間</option>
+              <option>三間</option>
+            </select>
+           </select>
+          </div>
+          <div class="col-md-auto">
+            <button type="button" class="btn btn-coffee" onclick="showOrder()">確認訂房</button>
+                      </div>
+          <div class="col-md-auto">
+            <a class="btn btn-outline-dark rounded-pill" href="room.html">回上一頁</a>
+          </div>
+          <div id="orderMessage" class="order-message">
+  已收到您的訂房需求，賴家咖啡町會為您保留這盞燈。
+</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+              </div>
+            </div>
+           
+          </form>
+    </div>
+</div>
+
+    </header>
+
+    <script src="js/bootstrap.js"></script>
+    <script> function showOrder(){
+    document.getElementById("orderMessage").style.display = "block";
+  }
+</script>
+</body>
+</html>

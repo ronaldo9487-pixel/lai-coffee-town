@@ -1,0 +1,97 @@
+body{
+    font-family: "Microsoft JhengHei", sans-serif;
+    background-image: linear-gradient(rgba(30,20,12,.55), rgba(30,20,12,.65)), url(../images/room2.png);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+.navbar{
+    background: rgba(42, 31, 23, 0.78) ;
+    backdrop-filter: blur(8px);
+}
+
+.navbar-brand{
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.nav-link{
+    color: #f6eadb ;
+}
+
+.nav-link:hover{
+    color: #d7a56d ;
+}
+
+#banner{
+    height: 120px;
+}
+
+.title{
+    color: #f6eadb;
+    text-align: center;
+    margin-top: 90px;
+    margin-bottom: 50px;
+}
+
+.title h1{
+    letter-spacing: 4px;
+}
+
+.title p{
+    color: #d8c7b6;
+}
+
+.card{
+    width: 18rem;
+    background: rgba(255, 248, 238, 0.82);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 10px 28px rgba(0,0,0,.28);
+    transition: .4s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 16px 36px rgba(0,0,0,.42);
+}
+
+.card-img-top{
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body{
+    padding: 22px;
+}
+
+.card-title{
+    color: #3a281d;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.card-text{
+    color: #6b4a33;
+}
+
+.btn-success{
+    background-color: #6f4e37;
+    border: none;
+    border-radius: 999px;
+    padding: 8px 20px;
+}
+
+.btn-success:hover{
+    background-color: #9a6a43;
+}
+.container{
+    padding-top: 140px;
+}
+h1{color: #f6eadb}
+h2{color: #f6eadb}
+p{color: rgb(0, 0, 0)}

@@ -1,0 +1,98 @@
+body{
+    font-family: "Microsoft JhengHei", sans-serif;
+    background-image: linear-gradient(rgba(30,20,12,.28), rgba(30,20,12,.28)), url(../images/indexpic.png);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.navbar{
+    background-color: rgba(42, 31, 23, 0.88) ;
+}
+
+.navbar-brand{
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.nav-link{
+    color: #f6eadb ;
+}
+
+.nav-link:hover{
+    color: #d7a56d ;
+}
+
+.text{
+    height: 88vh;
+    text-align: center;
+}
+
+.hero-card{
+    background: rgba(90, 60, 40, 0.16);
+    border: 1px solid rgba(255,255,255,0.08);
+    width: 380px;
+    padding: 15px 36px;
+    border-radius: 28px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+    transition: all 0.5s ease;
+}
+
+.hero-card h1{
+    font-size: 42px;
+    letter-spacing: 4px;
+    margin-bottom: 14px;
+    color: #f7efe7;
+}
+
+.hero-card p{
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+.hero-card:hover{
+    width: 620px;
+    padding: 42px 60px;
+    background: rgba(90, 60, 40, 0.26);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.4);
+}
+.hero-btn{
+    display: inline-block;
+
+    padding: 10px 28px;
+
+    border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 50px;
+
+    color: white;
+    text-decoration: none;
+
+    background: rgba(255,255,255,0.05);
+
+    backdrop-filter: blur(5px);
+
+    transition: all 0.4s ease;
+
+    max-height: 0;
+    overflow: hidden;
+
+    opacity: 0;
+
+    margin-top: 0;
+}
+.hero-card:hover .hero-btn{
+    max-height: 80px;
+
+    opacity: 1;
+
+    margin-top: 20px;
+}
+.hero-btn:hover{
+    background-color: #f7efe7;
+    color: #3a281d;
+}
+.navbar{
+    background: rgba(28, 20, 15, 0.55);
+    backdrop-filter: blur(8px);
+}
